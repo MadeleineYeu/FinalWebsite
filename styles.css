@@ -1,0 +1,525 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-image:url("totoro2.png");
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+    margin:auto;
+    width:100%;
+    height:800px;
+    min-height:200px;
+}
+
+header h1{
+    text-align:center;
+    color:white;
+    font-size: 140px;
+    font-family: "Figtree";
+    padding: 16rem 30px 0px 30px;
+    margin:auto;
+}
+
+header p{
+    text-align:center;
+    color:white;
+    font-size:30px;
+    padding-top:10px;
+    margin:auto;
+}
+
+.topnav{
+    display: flex;
+    justify-content: space-between;
+    padding: 1.5rem 2rem 1.5rem 2rem;
+    border-bottom: 3px solid rgb(48, 44, 62);
+    background: rgb(0, 0, 0);
+    /**rgb(241, 237, 241)**/
+    width:100%;
+    position:fixed;
+    font-size: 20px;
+    z-index: 1000;
+}
+
+.topnav nav{
+    display:flex;
+    gap:20px;
+}
+.topnav a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    cursor: url('totorowhite_cursor\ \(1\).png') 16 16, auto;
+    transition: 0.1s ease-in-out;
+}
+
+.topnav a:hover{
+    font-weight:bold;
+    border-bottom: 2px solid white;
+    cursor: url('totoroblue_cursor\ \(1\).png') 16 16, pointer;
+}
+
+@media(max-width:560px){
+    .topnav a{font-size:1.5vh}
+}
+
+@media(min-width:0px) and (max-width:400px){
+    .topnav a{font-size:3vw}
+}
+
+@media(max-width:630px){
+    header{height:40rem}
+}
+
+body{
+    font-family: "Quicksand";
+    /**background-color: rgb(255, 246, 240);**/
+    /**background-color: rgb(20, 21, 27);**/
+    margin:auto;
+    cursor: url('totorowhite_cursor\ \(1\).png') 16 16, auto;
+}
+
+p{
+    font-size: 22px;
+    line-height: 1.6;
+    color:black;
+    padding:20px;
+}
+
+.AboutContainer {
+    display: flex;
+    align-items: flex-start; 
+}
+
+.AboutText {
+    flex: 1 1 50%;             
+}
+
+.AboutText h3 {
+    margin-bottom: 15px;
+    padding: 120px 80px 20px 80px;
+    font-size: 40px;
+}
+
+.AboutText p {
+    padding: 0px 100px 20px 80px;     
+}
+
+.AboutContainer img {
+    flex: 1 1 50%;             
+    width: 50%;               
+    height: auto;
+    object-fit: contain;
+}
+
+.MiyazakiContainer {
+    display: flex;
+    align-items: flex-start;
+}
+
+.MiyazakiContainer img {
+    flex: 0 0 50%;             
+    width: 50%;               
+    height: auto;
+    object-fit: contain;
+}
+
+.MiyazakiText {
+    flex: 1 1 50%;             
+}
+
+.MiyazakiText h2 {
+    margin-bottom: 15px;
+    padding: 150px 80px 0px 80px;
+    font-size: 40px;
+}
+
+.MiyazakiText h3 {
+    margin-top: 50px;
+    margin-bottom: 15px;
+    padding: 20px 80px 20px 80px;
+    font-size: 40px;
+}
+
+.MiyazakiText p {
+    padding: 0px 100px 60px 80px;     
+}
+
+#Directors{
+    margin: 50px 0px;
+}
+
+
+.DirectorsContainer h3 {
+    margin-bottom: 15px;
+    padding: 100px 80px 20px 80px;
+    font-size: 40px;
+}
+
+.DirectorsContainer p {
+    padding: 0px 100px 60px 80px;     
+}
+
+.DirectorImages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 50px;
+    padding: 40px 0;
+    width: 70%;
+    margin: auto;
+}
+
+.DirectorImages figure {
+    text-align: center;
+}
+
+.DirectorImages figcaption {
+    text-align: center;
+    font-size: 24px;
+    color: rgb(43, 45, 65);
+    padding: 6px;
+    font-weight:bold;   
+    transition: 0.1s ease-in-out;
+}
+
+.DirectorImages figcaption:hover{
+    font-weight:bold;
+    border-bottom: 4px solid rgb(43, 45, 65);
+}
+
+.DirectorImages img {
+    width: 300px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: transform 0.3s ease;
+}
+
+.DirectorImages img:hover {
+    transform: scale(1.04);
+    cursor: url('totoroblue_cursor\ \(1\).png') 16 16, pointer;
+}
+
+.DirectorImages a{
+    text-decoration: none;
+    cursor: url('totoroblue_cursor\ \(1\).png') 16 16, pointer;
+}
+
+@media(max-width:370px){
+    .DirectorImages img {
+        width: 80vw;
+        height: auto;
+    }
+}
+
+#DiscoverGhibli{
+    /**background-color: rgb(0, 0, 0);;**/
+    background-image:url("stars-night-textured-backdrop.jpg");
+    height:400px;
+    color: white;
+    text-align: center;
+    font-size: 80px;
+}
+
+#DiscoverGhibli h3{
+    padding-top: 130px;
+    font-family: 'Figtree', sans-serif;
+    font-weight: 600;
+}
+#Films {
+    font-family: "Quicksand", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image:url("stars-night-textured-backdrop.jpg");
+    /**background-image: linear-gradient(to bottom, #000000, #2e2e49);**/
+    /**background-color: #f0f4f8;**/
+    padding: 60px;
+    height:auto;
+}
+
+.FilmsText h3{
+    font-family: 'Figtree', sans-serif;
+    font-weight: 600;
+    color: white;
+    font-size: 3rem;
+    margin: 4rem 0 0px 0;
+    text-align: center;
+}  
+
+.FilmsText p{
+    color: white;
+    font-size: 1.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+.tv-setup {
+    display: flex;
+    align-items: flex-end;
+    margin-bottom: 20px;
+    gap: 40px;
+}
+
+.tv-container {
+    width: 800px;
+    height: 480px;
+    background-color: #42464b;
+    border: 15px solid #2f3237;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.4);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+#tv-screen {
+    width: 90%;
+    height: 90%;
+    background-color: #000;
+    /**object-fit: contain;**/
+    transition: opacity 0.5s ease-in-out;
+    opacity: 1;
+}
+
+#loading-text {
+    color: white;
+    font-size: 1.2em;
+    position: absolute;
+    z-index: 10;
+}
+
+.remote-control {
+    width: 80px;
+    height: 180px; 
+    background-color: #7a7d80;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding: 15px 10px;
+}
+
+.remote-button {
+    cursor: pointer;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 0.8em;
+    font-weight: bold;
+    user-select: none;
+    transition: transform 0.1s;
+}
+
+.remote-button:hover {
+    transform: scale(1.05);
+    cursor: url('totoroblue_cursor\ \(1\).png') 16 16, pointer;
+}
+
+.remote-button:active {
+    transform: scale(0.95);
+}
+
+#next-button {
+    background-color: #4caf84;
+    border: 3px solid #38706c;
+}
+
+#prev-button {
+    background-color: #f4366f;
+    border: 3px solid #b02747;
+}
+
+.info-box {
+    width: 700px;
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    margin-bottom: 4rem;
+}
+
+#film-title {
+    color: #3f87a8;
+    margin-top: 0;
+    border-bottom: 2px solid #3f87a8;
+    padding: 20px;
+    padding-bottom: 5px;
+}
+
+#film-description {
+    font-size: 1.3em;
+    line-height: 1.6;
+    margin-bottom: 10px;
+}
+
+.meta-data {
+    font-size: 1em;
+    color: #666;
+    display: flex;
+    justify-content: space-between;
+}
+
+footer{
+    background-color: rgb(0, 0, 0);;
+    padding:auto;
+    margin:auto;
+    height:100%;
+    width:100%;
+}
+
+footer p{
+    padding:20px;
+    margin:auto;
+    color: white;
+}
+
+footer a{
+    color:white;
+}
+
+@media (min-width:1160px) and (max-width:1563px){
+    .AboutText p, .MiyazakiText p{font-size:1.4vw; padding:0px 60px 0px 60px;}
+    .AboutText h3, .MiyazakiText h3 {
+    font-size:2vw;
+    padding: 6rem 60px 0px 60px;
+}
+}
+
+@media (max-width: 1160px) {
+        .AboutText p{font-size:22px; padding:0px 4rem 2rem 4rem;}
+        .MiyazakiText p, .DirectorsContainer p {font-size:22px; padding:0px 4rem 4.5rem 4rem;}
+        .FilmsText p{font-size:22px; padding:2rem 4rem 2rem 4rem;}
+    .AboutText h3, .MiyazakiText h3, .DirectorsContainer h3 {
+    font-size:28px;
+    padding: 5rem 4rem 0px 4rem;
+}
+
+    .AboutContainer,
+.MiyazakiContainer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+     .MiyazakiText {
+        order: 1;
+    }
+
+    .MiyazakiContainer img {
+        order: 2;
+    }
+
+    .AboutContainer img,
+    .MiyazakiContainer img {
+        width: 100%;
+        margin-top: 5.5rem;
+    }
+
+@media(max-width:630px){
+    header h1{font-size:15vw}
+    .AboutText h3, .MiyazakiText h3, .DirectorsContainer h3 {
+        font-size: 4vw;
+        padding: 4rem 2.5rem 0 2.5rem;
+        margin-top:0;
+    }
+    .AboutText p, .MiyazakiText p, .DirectorsContainer p{
+        font-size: 3.5vw;
+        padding:0px 2.5rem 0 2.5rem;
+    }
+
+    .AboutContainer img,
+    .MiyazakiContainer img {
+        width: 100%;
+        margin-top: 4.6rem;
+    }
+}
+
+@media (max-width: 700px) {
+    .DirectorImages {
+        gap: 25px;
+    }
+
+    .DirectorImages img {
+        width: 50vw;
+        height: auto;
+    }
+
+    .DirectorImages figcaption {
+        font-size: 20px;
+    }
+}
+}
+
+@media (max-width: 1000px) {
+    .tv-setup {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tv-container {
+        width: 95%;
+        height: 100%;
+        height: 300px;
+    }
+
+    .remote-control {
+        flex-direction: row;
+        width: auto;
+        height: auto;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    .remote-button {
+        width: 60px;
+        height: 60px;
+        font-size: 1em;
+    }
+
+    #next-button{
+        order:2;
+    }
+}
+
+@media (max-width: 520px){
+      .tv-container {
+        width: 80%;
+        height: 100%;
+    }
+}
+
+@media (max-width: 800px) {
+    #Films {
+        padding: 40px 10px;
+        height: auto;
+    }
+
+    .info-box {
+        width: 90%;
+        padding: 15px;
+    }
+
+    #film-title {
+        font-size: 1.4rem;
+    }
+
+    #film-description {
+        font-size: 1rem;
+    }
+}
+
+

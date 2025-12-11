@@ -1,0 +1,240 @@
+/* -------------------- GENERAL RESET -------------------- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Quicksand", sans-serif;
+    background-color: #faf9f6;
+    color: #333;
+    line-height: 1.6;
+    cursor: url('totorowhite_cursor.png'), auto;
+}
+
+h1, h2, h3 {
+    font-family: "Figtree", sans-serif;
+    font-weight: 700;
+}
+
+
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+/* -------------------- HEADER -------------------- */
+header {
+    position: relative;
+    background-image: url("totoro.png");
+    background-size: cover;
+    background-position: center;
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 5rem;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.6);
+}
+
+.topnav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3%;
+    background-color: rgba(0,0,0,0.8);
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.topnav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 25px;
+    transition: all 0.2s ease;
+}
+
+.topnav a:hover {
+    border-bottom: 2px solid #fff;
+}
+
+/* -------------------- SECTION LAYOUTS -------------------- */
+.AboutContainer, .MiyazakiContainer {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 60px 8%;
+}
+
+.AboutText, .MiyazakiText {
+    flex: 1 1 50%;
+    min-width: 300px;
+}
+
+.AboutContainer img, .MiyazakiContainer img {
+    flex: 1 1 50%;
+    max-width: 100%;
+    height: auto;
+    border-radius: 15px;
+    object-fit: cover;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Headings spacing */
+.AboutText h2, .MiyazakiText h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.AboutText h3, .MiyazakiText h3 {
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+/* -------------------- DIRECTORS -------------------- */
+.DirectorImages {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding: 40px 0;
+}
+
+.DirectorImages figure {
+    text-align: center;
+}
+
+.DirectorImages img {
+    width: 200px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.DirectorImages img:hover {
+    transform: scale(1.05);
+}
+
+/* -------------------- FILMS SECTION -------------------- */
+#Films {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 8%;
+    background-color: #f0f4f8;
+}
+
+.tv-setup {
+    display: flex;
+    gap: 40px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 30px;
+}
+
+.tv-container {
+    width: 700px;
+    height: 400px;
+    background-color: #222;
+    border: 12px solid #333;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+#tv-screen {
+    width: 95%;
+    height: 90%;
+    object-fit: contain;
+    transition: opacity 0.5s ease-in-out;
+}
+
+#loading-text {
+    position: absolute;
+    color: white;
+    font-size: 1.2rem;
+}
+
+.remote-control {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    width: 80px;
+    height: 180px;
+    background-color: #6a6a6a;
+    border-radius: 12px;
+    padding: 15px 0;
+}
+
+.remote-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: #4CAF50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8rem;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.remote-button#prev-button { background-color: #f44336; }
+
+.remote-button:hover { transform: scale(1.05); }
+.remote-button:active { transform: scale(0.95); }
+
+.info-box {
+    max-width: 600px;
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    margin-top: 20px;
+    text-align: center;
+}
+
+#film-title {
+    font-size: 1.5rem;
+    color: #3f68a8;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #3f68a8;
+    padding-bottom: 5px;
+}
+
+.meta-data {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.9rem;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* -------------------- FOOTER -------------------- */
+footer {
+    background-color: #4b4654;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+}
